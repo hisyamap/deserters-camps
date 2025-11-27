@@ -1,0 +1,27 @@
+{
+  "placement": {
+    "type": "minecraft:random_spread",
+    "spread_type": "triangular",
+    "salt": 754515,
+    "separation": 16,
+    "spacing": 40,
+    "exclusion_zone": {
+      "other_set": "minecraft:villages",
+      "chunk_count": 12
+    }
+  },
+  "structures": [
+    {
+      "structure": "deserters_settlement:oak_big_camp",
+      "weight": 1
+    },
+    {
+      "structure": "deserters_settlement:spruce_big_camp",
+      "weight": 1
+    },
+    {
+      "structure": "deserters_settlement:acacia_big_camp",
+      "weight": 1
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "placement": {
+    "type": "minecraft:random_spread",
+    "spread_type": "linear",
+    "salt": 15616466,
+    "separation": 12,
+    "spacing": 34,
+    "exclusion_zone": {
+      "other_set": "minecraft:villages",
+      "chunk_count": 10
+    }
+  },
+  "structures": [
+    {
+      "structure": "deserters_settlement:oak_medium_camp",
+      "weight": 1
+    },
+    {
+      "structure": "deserters_settlement:spruce_medium_camp",
+      "weight": 1
+    },
+    {
+      "structure": "deserters_settlement:acacia_medium_camp",
+      "weight": 1
+    },
+    {
+      "structure": "deserters_settlement:birch_medium_camp",
+      "weight": 1
+    },
+    {
+      "structure": "deserters_settlement:jungle_medium_camp",
+      "weight": 1
+    },
+    {
+      "structure": "deserters_settlement:dark_oak_medium_camp",
+      "weight": 1
+    }
+  ]
+}

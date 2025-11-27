@@ -1,0 +1,87 @@
+{
+"name": "deserters_settlement:buildings",
+  "fallback": "minecraft:empty",
+  "elements": [
+    {
+      "weight": 1,
+      "element": {
+        "location": "deserters_settlement:acacia/big_camp/buildings/guard_tower",
+        "processors": "minecraft:empty",
+	      "projection": "rigid",
+        "element_type": "minecraft:single_pool_element"
+      }
+    },
+    {
+      "weight": 1,
+      "element": {
+        "location": "deserters_settlement:acacia/big_camp/buildings/archery_range",
+        "processors": "minecraft:empty",
+	      "projection": "rigid",
+        "element_type": "minecraft:single_pool_element"
+      }
+    },
+    {
+      "weight": 1,
+      "element": {
+        "location": "deserters_settlement:acacia/big_camp/buildings/big_sleeping_tent",
+        "processors": "minecraft:empty",
+	      "projection": "rigid",
+        "element_type": "minecraft:single_pool_element"
+      }
+    },
+    {
+      "weight": 1,
+      "element": {
+        "location": "deserters_settlement:acacia/big_camp/buildings/big_magician_tent",
+        "processors": "minecraft:empty",
+	      "projection": "rigid",
+        "element_type": "minecraft:single_pool_element"
+      }
+    },
+    {
+      "weight": 1,
+      "element": {
+        "location": "deserters_settlement:acacia/big_camp/buildings/big_workshop_tent",
+        "processors": "minecraft:empty",
+	      "projection": "rigid",
+        "element_type": "minecraft:single_pool_element"
+      }
+    },
+    {
+      "weight": 1,
+      "element": {
+        "location": "deserters_settlement:acacia/big_camp/buildings/big_storage_tent",
+        "processors": "minecraft:empty",
+	      "projection": "rigid",
+        "element_type": "minecraft:single_pool_element"
+      }
+    },
+    {
+      "weight": 1,
+      "element": {
+        "location": "deserters_settlement:acacia/big_camp/buildings/big_lumber_storage",
+        "processors": "minecraft:empty",
+	      "projection": "rigid",
+        "element_type": "minecraft:single_pool_element"
+      }
+    },
+    {
+      "weight": 1,
+      "element": {
+        "location": "deserters_settlement:acacia/big_camp/buildings/big_small_tent",
+        "processors": "minecraft:empty",
+	      "projection": "rigid",
+        "element_type": "minecraft:single_pool_element"
+      }
+    },
+    {
+      "weight": 1,
+      "element": {
+        "location": "deserters_settlement:acacia/big_camp/buildings/big_medium_tent",
+        "processors": "minecraft:empty",
+	      "projection": "rigid",
+        "element_type": "minecraft:single_pool_element"
+      }
+    }
+  ]
+}
